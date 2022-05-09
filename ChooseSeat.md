@@ -12,7 +12,6 @@
 
 **목차**
 
-0. Home
 
 [1. 서비스](https://github.com/ChooseSeat/ChooseSeat/wiki/1.-서비스)
  - 서비스 상세
