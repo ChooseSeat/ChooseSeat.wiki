@@ -13,7 +13,7 @@
 **목차**
 
 
-[1. 서비스](https://github.com/ChooseSeat/ChooseSeat/wiki/1.-서비스)
+[1. 서비스 안내](http://chooseseat-chooseseat-dkj8no3yc0p.ws-us45.gitpod.io)
  - 서비스 상세
  - 사용 가이드
  - 기술 상세
