@@ -26,7 +26,7 @@
 
 [4. 그 외](https://github.com/ChooseSeat/ChooseSeat/wiki/*-그외-필요한-정보들)
 
-
+[5. 구현 이미지 ](https://github.com/ChooseSeat/ChooseSeat/wiki/--WIKI에서-완성된-함수-설명-및-결과-이미지를-이용한-페이지-추가)
 
 Who Are We
 고영서    
