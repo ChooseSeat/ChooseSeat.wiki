@@ -15,28 +15,22 @@
 
 [1. 서비스 안내](http://chooseseat-chooseseat-dkj8no3yc0p.ws-us45.gitpod.io)
  - 서비스 상세
- - 사용 가이드
  - 기술 상세
 
 
-[2. 디자인](https://github.com/ChooseSeat/ChooseSeat/wiki/2.-디자인)
-* BI
-* UI/UX
-* 리소스
+[2. 일정](https://github.com/ChooseSeat/ChooseSeat/wiki/*-각-함수-담당자-및-개발일정)
+ - 구현해야 할 함수 목록 
 
+[3. 함수 설명](https://github.com/ChooseSeat/ChooseSeat/wiki/*-각-함수의-기능에-대한-간단한-설명)
+ - 개발 함수 목록& 설명 
 
-[3. 협업](https://github.com/ChooseSeat/ChooseSeat/wiki/3.-협업)
-* 개발일지
-* 협업 컨벤션
-* 프로젝트 참여자
+[4. 그 외](https://github.com/ChooseSeat/ChooseSeat/wiki/*-그외-필요한-정보들)
 
-
-[4. 회고](https://github.com/ChooseSeat/ChooseSeat/wiki/4.-회고)
 
 
 Who Are We
-고영서 ()   
-강예원 (KangYWon)
+고영서    
+강예원 
 
 
 
